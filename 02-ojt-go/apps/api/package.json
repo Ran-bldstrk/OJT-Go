@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "@stellarx/ojt-go-api",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "check": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,1 @@
+import Fastify from "fastify"; const app=Fastify(); app.get("/health",async()=>({status:"ok"})); app.get("/ready",async()=>({status:"ready"})); app.listen({port:Number(process.env.API_PORT??4102),host:"0.0.0.0"});
